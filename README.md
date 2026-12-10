@@ -207,3 +207,9 @@ The calculator, the scanner, the scoring model and the example data are original
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [biggest-money-laundering-cases](https://github.com/SharonVivenix/biggest-money-laundering-cases): Biggest money laundering cases as postmortems, each turned into a runnable transaction monitoring rule with a coverage check.
+- [check-if-a-company-is-legitimate](https://github.com/SharonVivenix/check-if-a-company-is-legitimate): Check if a company is legitimate with a Python scorer that weights registry, licence, web and payment evidence by cost to fake.
+- [know-your-business-kyb](https://github.com/SharonVivenix/know-your-business-kyb): Know your business KYB as code: UBO ownership graph resolution, CRN/EIN/LEI checks and risk tiering in stdlib Python.
