@@ -5,7 +5,7 @@
   </a>
 </p>
 
-Every bookmaker price hides a probability, and [arbitrage sports betting](https://www.idenfy.com/blog/arbitrage-sports-betting/) is what happens when two bookmakers disagree about that probability by more than their margins can absorb. Back every outcome at the best available price, size each stake correctly, and the result of the match stops mattering. The bettor gets paid whatever happens, usually 1 to 5 percent of the money staked.
+Every bookmaker price hides a probability, and [arbitrage sports betting](https://www.idenfy.com/) is what happens when two bookmakers disagree about that probability by more than their margins can absorb. Back every outcome at the best available price, size each stake correctly, and the result of the match stops mattering. The bettor gets paid whatever happens, usually 1 to 5 percent of the money staked.
 
 The same inequality sits on both sides of the counter. A bettor uses it to find the gap. An operator uses it to recognise the accounts that only ever bet into that gap. This repository treats arbitrage as one equation and ships [arb.py](arb.py), a dependency free Python script with three subcommands:
 
